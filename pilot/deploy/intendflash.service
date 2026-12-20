@@ -1,0 +1,35 @@
+[Unit]
+Description=INTENDFLASH single-section pilot
+After=network-online.target time-sync.target
+Wants=network-online.target
+StartLimitIntervalSec=120
+StartLimitBurst=6
+
+[Service]
+Type=simple
+User=intendflash
+Group=intendflash
+WorkingDirectory=/opt/intendflash/pilot
+EnvironmentFile=/etc/intendflash/pilot.env
+StateDirectory=intendflash
+StateDirectoryMode=0700
+UMask=0077
+ExecStartPre=/usr/bin/node manage.js verify
+ExecStart=/usr/bin/node server.js
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=25
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+ProtectKernelModules=yes
+RestrictSUIDSGID=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+CapabilityBoundingSet=
+
+[Install]
+WantedBy=multi-user.target

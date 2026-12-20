@@ -1,0 +1,20 @@
+✔ parallel registrations reserve only the remaining seats, reject duplicates and preserve revisions (16.002149ms)
+✔ roster access moves immediately, observer cannot write, unrelated students see no roster (15.232841ms)
+✔ attendance and permission differ, rechecks required and no-show cannot get OD (30.51847ms)
+✔ early departure, corrected notice and a mandatory partial decision reason (7.933668ms)
+✔ inactive classes, substitutions, reapproval and same-day schedule changes (21.816391ms)
+✔ restart during the final window generates only a current list; preview rows stay inert (37.698718ms)
+✔ the test outbox targets one address and does not retry ambiguous outcomes (10.676729ms)
+✔ distinct class owners, coordinator notifications, rejected registration and non-OD events (10.444174ms)
+✔ real login, role checks, stale writes, session invalidation and staff-only lookup (3061.731766ms)
+✔ ending student coordinator duty immediately revokes the view and retains attendance history (19.603365ms)
+✔ a pending request expires at the period end and cannot be approved retroactively (4.935732ms)
+✔ mock Graph throttling, acceptance and holding the backlog when the recipient changes (21.512516ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3841.738344
