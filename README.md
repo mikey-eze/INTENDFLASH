@@ -1,5 +1,11 @@
 # INTENDFLASH
 
+## Interactive campus prototype
+
+Open [prototype/README.md](prototype/README.md) for the new student and teacher demo. Start it with `node prototype/server.js` and visit [http://127.0.0.1:4178](http://127.0.0.1:4178). No cloud database or package install is needed for this version.
+
+## Original application
+
 College Event Registration & Attendance Authorization System.
 
 ## Stack
