@@ -1,0 +1,13 @@
+{
+  "name": "intendflash-campus",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24 <25"},
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "start": "node local.mjs",
+    "build": "node check.mjs"
+  },
+  "dependencies": {"@netlify/database":"2.0.6"}
+}
