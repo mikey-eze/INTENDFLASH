@@ -1,0 +1,27 @@
+{
+  "section":"CSE-E",
+  "accounts":[
+    {"id":"ADMIN","name":"Campus Admin","role":"admin"},
+    {"id":"FAC01","name":"Dr Asha Rao","role":"teacher"},
+    {"id":"FAC02","name":"Dr Kiran Das","role":"teacher","publisher":true},
+    {"id":"FAC03","name":"Prof Nisha Ali","role":"teacher"},
+    {"id":"DEMO101","name":"Student A","role":"student"},
+    {"id":"DEMO102","name":"Student B","role":"student"},
+    {"id":"DEMO103","name":"Student C","role":"student"},
+    {"id":"DEMO104","name":"Student D","role":"student"},
+    {"id":"DEMO105","name":"Student E","role":"student"}
+  ],
+  "holidays":[],
+  "weekly":[
+    [1,"COA","09:10","10:10","FAC01"], [1,"DBMS","10:10","11:10","FAC02"], [1,"Library","11:10","12:10",null],
+    [1,"Aptitude","13:00","14:00","FAC02"], [1,"AOA","14:00","15:00","FAC03"], [1,"DSUP Lab","15:00","17:00","FAC01"],
+    [2,"DMS","09:10","10:10","FAC01"], [2,"AOA","10:10","11:10","FAC03"], [2,"OOP","11:10","12:10","FAC03"],
+    [2,"DBMS Lab","13:00","15:00","FAC02"], [2,"Holistic hour","15:00","17:00",null],
+    [3,"OOP","09:10","10:10","FAC03"], [3,"DBMS","10:10","11:10","FAC02"], [3,"COA","11:10","12:10","FAC01"],
+    [3,"Library","13:00","14:00",null], [3,"DMS","14:00","15:00","FAC01"], [3,"Holistic hour","15:00","17:00",null],
+    [4,"OOP","09:10","10:10","FAC03"], [4,"DSUP","10:10","11:10","FAC02"], [4,"Library","11:10","12:10",null],
+    [4,"Mentor","13:00","14:00",null], [4,"COA","14:00","15:00","FAC01"], [4,"OOPS Lab","15:00","17:00","FAC03"],
+    [5,"AOA","09:10","10:10","FAC03"], [5,"Certification","10:10","12:10",null], [5,"DMS","13:00","14:00","FAC01"],
+    [5,"DBMS","14:00","15:00","FAC02"], [5,"AOA Lab","15:00","17:00","FAC03"]
+  ]
+}

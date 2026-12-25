@@ -1,0 +1,11 @@
+[Unit]
+Description=Hourly INTENDFLASH snapshots
+
+[Timer]
+OnCalendar=hourly
+Persistent=true
+RandomizedDelaySec=60
+Unit=intendflash-backup.service
+
+[Install]
+WantedBy=timers.target

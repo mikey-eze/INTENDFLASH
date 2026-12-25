@@ -1,0 +1,13 @@
+{"utc":"2026-12-20T16:58:51.324Z","event":"fixture","date":"2026-12-20","from":"22:31","list":"22:32","end":"22:42","zone":"Asia/Kolkata","mail":"off"}
+{"utc":"2026-12-20T16:58:57.996Z","event":"action","id":"FAC02","op":"create"}
+{"utc":"2026-12-20T16:58:58.026Z","event":"action","id":"DEMO101","op":"register"}
+{"utc":"2026-12-20T16:58:58.045Z","event":"action","id":"FAC02","op":"request"}
+{"utc":"2026-12-20T16:58:58.070Z","event":"action","id":"FAC01","op":"permit"}
+{"utc":"2026-12-20T16:58:58.078Z","event":"action","id":"DEMO102","op":"register"}
+{"utc":"2026-12-20T16:58:58.083Z","event":"action","id":"FAC02","op":"request"}
+{"utc":"2026-12-20T16:58:58.089Z","event":"action","id":"FAC01","op":"permit"}
+{"utc":"2026-12-20T17:01:02.203Z","event":"persisted_by_scheduler","kind":"Start","scheduledIST":"22:31","verifiedAfterMs":2203,"alerts":1,"body":"CSE-E · 2026-12-20 · 22:31 to 22:42 IST\nDEMO101 · Participant · Pilot rehearsal · 22:31 to 22:42\nDEMO102 · Participant · Pilot rehearsal · 22:31 to 22:42\nPermission only. Check event presence before OD."}
+{"utc":"2026-12-20T17:01:02.247Z","event":"action","id":"FAC02","op":"mark"}
+{"utc":"2026-12-20T17:01:02.254Z","event":"server_restarted"}
+{"utc":"2026-12-20T17:02:02.203Z","event":"persisted_by_scheduler","kind":"List","scheduledIST":"22:32","verifiedAfterMs":2203,"alerts":2,"body":"CSE-E · 2026-12-20 · 22:31 to 22:42 IST\nDEMO101 · Participant · Pilot rehearsal · Verified · In 22:31\nReview partial visits and missing checks. OD requires a teacher decision."}
+{"utc":"2026-12-20T17:02:02.210Z","event":"PASS","participants":2,"verified":1,"noShow":1,"duplicateAlerts":0,"externalEmails":0}

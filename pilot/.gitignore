@@ -1,0 +1,8 @@
+.data/
+*.db*
+*.sqlite*
+.env*
+!.env.example
+*.private.*
+*.local
+*.bak

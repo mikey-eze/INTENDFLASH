@@ -1,0 +1,19 @@
+[Unit]
+Description=Verified SQLite backup for INTENDFLASH
+
+[Service]
+Type=oneshot
+User=intendflash
+Group=intendflash
+WorkingDirectory=/opt/intendflash/pilot
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+Environment=DATA_DIR=/var/lib/intendflash
+Environment=BACKUP_DIR=/var/backups/intendflash
+UMask=0077
+ExecStart=/bin/sh deploy/snapshot.sh
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+ReadWritePaths=/var/lib/intendflash /var/backups/intendflash
+

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INTENDFLASH · Set up a key</title>
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/pilot.css">
+<script defer src="/setup.js"></script>
+</head>
+<body><div class="gatewrap"><main class="panel" style="max-width:600px;padding:32px">
+<div class="brand" style="height:auto"><img width="32" height="32" src="/mark.svg" alt="">INTENDFLASH</div>
+<h1 style="margin:28px 0 8px">Create your admin key</h1>
+<p>Only the project owner can approve this key. Generating one here does not grant access.</p>
+<button class="primary" id="generate">Generate on this device</button>
+<section id="details" hidden>
+<h2>1. Save your private key</h2>
+<p>Store this in a password manager under ADMIN. Never send it in chat. Closing this page clears it.</p>
+<label>Private key<input id="private" readonly type="password" autocomplete="off" style="width:100%"></label>
+<button class="outline" id="saveKey">Copy private key</button>
+<h2 style="margin-top:25px">2. Copy the public ID</h2>
+<p>Send only this public ID to the project owner for approval.</p>
+<label>Public ID<input id="public" readonly style="width:100%"></label>
+<button class="primary" id="copyId">Copy public ID</button>
+<p id="notice" role="status"></p>
+</section>
+<p style="margin-top:24px"><a href="/">Return to sign in</a></p></main></div></body></html>

@@ -1,5 +1,19 @@
 # INTENDFLASH
 
+## Netlify campus demo
+
+Start with the [independent campus app](campus/README.md). Its Netlify base directory is `campus`. A separate offline presentation runs with Node 24 from that folder. Use fictional data. Never commit credentials or a database.
+
+## Shared server pilot
+
+Use [the pilot quick start](pilot/README.md) for individual sign-ins, a shared SQLite database and automatic class-start and attendance notices. Run from the `pilot` folder with Node.js 24. See the [campus checklist](pilot/PILOT.md), [Linux deployment instructions](pilot/deploy/README.md) and [rehearsal log](pilot/evidence/rehearsal.jsonl). Use fictional records only. Email defaults to preview mode.
+
+## Interactive campus prototype
+
+Open [prototype/README.md](prototype/README.md) for the new student and teacher demo. Start it with `node prototype/server.js` and visit [http://127.0.0.1:4178](http://127.0.0.1:4178). No cloud database or package install is needed for this version.
+
+## Original application
+
 College Event Registration & Attendance Authorization System.
 
 ## Stack
